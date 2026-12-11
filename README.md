@@ -6,10 +6,10 @@ I work on the [Arizona CoVHORT study](https://covhort.arizona.edu/), a populatio
 
 Other work I’m involved in:
 
-LC and food insecurity: my first paper as lead author (preprint)
-Social support and resilience among people with LC in Arizona CoVHORT
-A photovoice study on greenspace and health in Southern Arizona
-A Fred Hutch study at the Uganda Cancer Institute on delays in antibiotic treatment for neutropenic fever
+LC and food insecurity - my first paper as lead author (preprint); 
+Social support and resilience among people with LC in Arizona CoVHORT;
+A photovoice study on greenspace and health in Southern Arizona;
+A Fred Hutch study at the Uganda Cancer Institute on delays in antibiotic treatment for neutropenic fever;
 Outbreak investigation with the [SAFER](https://publichealth.arizona.edu/sites/publichealth.arizona.edu/files/SAFER.pdf) team
 
 I’m a [BIO5 Graduate Fellow](https://bio5.org/news/bio5-announces-first-cohort-graduate-fellows-transdisciplinary-science) and was a [Roots for Resilience Fellow](https://wees.arizona.edu/person/chidera-ejike) with CyVerse and the Data Science Institute. Before grad school, I taught DNA barcoding and PCR to secondary-school students in Nigeria. I still enjoy explaining things more than almost anything else in research.
