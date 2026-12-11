@@ -12,7 +12,7 @@ A photovoice study on greenspace and health in Southern Arizona
 A Fred Hutch study at the Uganda Cancer Institute on delays in antibiotic treatment for neutropenic fever
 Outbreak investigation with the [SAFER](https://publichealth.arizona.edu/sites/publichealth.arizona.edu/files/SAFER.pdf) team
 
-I’m a [BIO5 Graduate Fellow](https://bio5.org/news/bio5-announces-first-cohort-graduate-fellows-transdisciplinary-science) and was a [Roots for Resilience Fellow with CyVerse and the Data Science Institute](https://wees.arizona.edu/person/chidera-ejike). Before grad school, I taught DNA barcoding and PCR to secondary-school students in Nigeria. I still enjoy explaining things more than almost anything else in research.
+I’m a [BIO5 Graduate Fellow](https://bio5.org/news/bio5-announces-first-cohort-graduate-fellows-transdisciplinary-science) and was a [Roots for Resilience Fellow]((https://wees.arizona.edu/person/chidera-ejike)) with CyVerse and the Data Science Institute. Before grad school, I taught DNA barcoding and PCR to secondary-school students in Nigeria. I still enjoy explaining things more than almost anything else in research.
 
 Most of my code is in R (tidyverse, ggplot2, gtsummary, tidymodels), usually in Quarto. Right now I’m learning metagenomic analysis pipelines and methods for integrating multi-omic data.
 
